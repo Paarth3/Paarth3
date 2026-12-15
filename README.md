@@ -1,25 +1,28 @@
-## Hi there 👋
+## Hi, I'm Paarth 👋
 
-### 🤔 Who is Paarth?
+I'm a second-year Computer Science student at the University of Waterloo, with a minor in Physics. I like working where software meets hardware. At the moment, I'm interested in embedded systems, though I enjoy exploring computer vision, robotics, networking and the cloud too. Also, I do macro photography.
 
-I am a second-year Computer Science student at the University of Waterloo. I enjoy learning, building new things, and doing some macro photography in my free time.
+### 🚀 What I'm working on
 
-### 🔭 What is Paarth currently working on?
+- **Firmware Developer @ UW Rocketry:** Writing a C driver for an STM32 that reads GPS data from a u-blox GNSS receiver over UART and sends it to the flight computer over CAN for canard control.
+- **Previously, AI & Computer Vision Co-op @ Martinrea International:** Built a real-time human-detection system on an NVIDIA Jetson Nano that halts welding robots when a worker enters their operating zone.
 
-Recent projects include:
-- An automated Bash utility that traverses a multi-file codebase to generate a highly structured, detailed file-by-file summary in JSON format.
-- A cloud-based personalized marketing email generator that uses services like AWS Bedrock and AWS Lambda to automatically create a marketing email for each potential customer based on their interests/hobbies.  
-- Drawbie: A personal digital closet and outfit visualizer mobile app. Users can digitize their wardrobe items by uploading images, virtually try on different outfit combinations and save them for future reference.
-- A Publisher-Subscriber model built on the ROS2 framework that mimics a Reactor safety control system
-- A multi-user group chat application system built on the Berkeley Socket API.
-- A cross-platform, multi-threaded networking system built on the Berkeley Socket API.
-- A console-based inventory management system featuring dynamic memory and Role-Based Access Control (RBAC).
+### 🛠️ Projects
 
-### 🪛 What Languages and Tools does he use?
+- **Group Chat System:** A cross-platform, multithreaded chat server and client in C++ built on the Berkeley Sockets API, with a custom length-prefixed message protocol.
+- **Networking System:** A cross-platform, multithreaded networking system built on the Berkeley Sockets API.
+- **ROS 2 Reactor Safety System:** A publisher-subscriber system in ROS 2 that simulates a reactor safety control system.
+- **Marketing Email Engine:** A serverless AWS tool that uses Bedrock and Lambda to write a personalized email for each new potential customer based on their interests.
+- **Project Packager:** A Bash tool that scans a codebase and uses the Gemini API to produce a structured, file-by-file JSON summary.
+- **Drawbie:** A mobile app for digitizing your wardrobe, trying on outfit combinations and saving your favourites.
+- **Inventory Management System:** A console-based inventory system in C++ with dynamic memory management and role-based access control.
 
-- **Languages:** C/C++, Python, Bash Scripting
-- **Tools/Domains:** Cloud Computing (AWS), ROS2, Computer Vision (OpenCV), Berkeley Sockets API, Git, Linux/Ubuntu environment
+### 🧰 Languages and tools
 
-### 📫 How can I reach Paarth?
+- **Languages:** C/C++, Python, Bash
+- **Embedded:** STM32, UART, CAN, NVIDIA Jetson
+- **Tools:** ROS 2, OpenCV, AWS, Berkeley Sockets, Git, Linux
 
-I encourage you to visit my [Personal Website](https://paarthpasari.vercel.app/). You can contact me via [LinkedIn](https://www.linkedin.com/in/paarth-pasari/) or my [University Email](mailto:ppasari@uwaterloo.ca)
+### 📫 Get in touch
+
+Find me on [LinkedIn](https://www.linkedin.com/in/paarth-pasari/) or email me at [ppasari@uwaterloo.ca](mailto:ppasari@uwaterloo.ca).
